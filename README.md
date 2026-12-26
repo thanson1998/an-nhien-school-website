@@ -1,19 +1,18 @@
-# Trường Tiểu học An Nhiên
+# Trường Tiểu học Chu Văn An
 
-Website tĩnh độc lập, dựng bằng HTML, CSS và JavaScript thuần. Toàn bộ mã nguồn và ảnh minh họa của website nằm trong thư mục này, sẵn sàng để dùng như gốc của một repository riêng.
+Website tĩnh dùng HTML, CSS và JavaScript thuần. Giao diện có các mục giới thiệu, tin tức, chương trình đào tạo, số liệu, thư viện ảnh, video, đối tác, câu hỏi thường gặp và cảm nhận giáo viên.
 
 ## Chạy tại máy
 
 Mở `index.html` bằng trình duyệt. Website không cần cài gói hay chạy máy chủ.
 
-## Đưa lên GitHub Pages
+## Xuất bản
 
-Tạo repository riêng tên `an-nhien-school-website`, đưa các tệp trong thư mục này lên nhánh `main`, sau đó vào **Settings → Pages** và chọn triển khai từ nhánh `main`, thư mục gốc (`/`).
+Repository này được cấu hình GitHub Pages từ nhánh `main`, thư mục gốc (`/`).
 
-## Nội dung mẫu cần cập nhật
+## Liên hệ và nội dung
 
-- Tên trường hiện dùng trong giao diện: **Trường Tiểu học An Nhiên**.
-- Địa chỉ, số điện thoại, email, năm học, tin tức và trích dẫn là nội dung minh họa.
-- Hình minh họa SVG trong `assets/photos/` được tạo riêng cho website.
-
-Hãy thay các thông tin minh họa bằng nội dung chính thức của trường trước khi công bố website. Website hiện không kèm ảnh học sinh từ ảnh tham khảo.
+- Nút gọi và Zalo dùng số 0985 899 964; email hiển thị là `info@chuvananhanoi.edu.vn`.
+- Nút Facebook và Messenger mở fanpage Chu Văn An; nút Zalo dùng số liên hệ trên.
+- Tin tức, số liệu, trích dẫn và hình minh họa SVG là nội dung mẫu để trình bày giao diện. Hãy cập nhật nội dung chính thức của trường trước khi dùng làm kênh thông tin chính thức.
+- Website dùng hình minh họa được tạo riêng, không dùng ảnh học sinh trong ảnh tham khảo.
