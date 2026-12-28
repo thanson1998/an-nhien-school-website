@@ -73,10 +73,3 @@ document.querySelector("#site-search")?.addEventListener("submit", (event) => {
     showToast("Chưa tìm thấy nội dung phù hợp. Hãy thử một từ khóa khác.");
   }
 });
-
-document.querySelectorAll(".video-card").forEach((card) => {
-  card.addEventListener("click", (event) => {
-    event.preventDefault();
-    showToast("Video giới thiệu sẽ được cập nhật khi nhà trường bổ sung nội dung.");
-  });
-});

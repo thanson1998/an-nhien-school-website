@@ -34,6 +34,7 @@ button { font: inherit; }
 .social-links a { display: grid; place-items: center; width: 20px; height: 24px; opacity: .95; transition: opacity .2s, transform .2s; }
 .social-links a:hover { opacity: .75; transform: translateY(-1px); }
 .social-links svg { width: 17px; height: 17px; fill: currentColor; }
+.social-links a:nth-child(2) svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .social-links svg:nth-child(1) { stroke: none; }
 .social-links a:nth-child(3) svg { fill: none; stroke: currentColor; stroke-width: 2; }
 .social-links .dot { fill: currentColor; stroke: none; }
@@ -437,15 +438,27 @@ button { font: inherit; }
 .about-photo span { position: absolute; right: 0; bottom: 0; left: 0; padding: 13px 16px; color: #fff; background: linear-gradient(90deg,rgba(91,13,29,.88),rgba(179,25,46,.66)); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
 .about-copy h2 { max-width: 520px; margin: 0 0 15px; font-size: clamp(31px,4vw,47px); letter-spacing: -.05em; line-height: 1.08; }
 .about-copy > p:not(.eyebrow) { max-width: 520px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.about-copy > p:not(.eyebrow) + p { margin-top: 10px; }
 .about-points { display: flex; flex-wrap: wrap; gap: 8px; margin: 21px 0 24px; }
 .about-points span { padding: 7px 10px; color: var(--red-dark); background: #fff1f2; border: 1px solid #f2dfe1; border-radius: 3px; font-size: 9px; font-weight: 750; }
 .news-section { background: #fff8f8; }
 .news-grid { row-gap: 34px; }
+.archive-note { margin: -20px 0 27px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.news-summary { margin: 9px 0 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
 .programs-section { background: #fff; }
-.stats-grid { grid-template-columns: repeat(5,1fr); }
+.stats-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .stat { padding-inline: 8px; }
+.stat strong { font-size: 20px; letter-spacing: -.025em; }
+.stat small { max-width: 205px; font-size: 10px; }
 .album-grid { grid-template-columns: 1.15fr 1fr 1fr 1fr; }
 .album-large { min-height: 310px; }
+
+.care-section { background: #fff8f8; }
+.care-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.care-card { min-height: 210px; padding: 23px 20px; background: #fff; border: 1px solid #f0e1e2; box-shadow: 0 8px 24px rgba(67,20,29,.035); }
+.care-icon { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 17px; color: #fff; background: var(--red); border-radius: 50%; font-size: 17px; }
+.care-card h3 { margin: 0 0 9px; font-size: 14px; letter-spacing: -.015em; }
+.care-card p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.75; }
 
 .partners-section { background: #fff8f8; }
 .partner-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); align-items: center; gap: 18px; }
@@ -490,12 +503,13 @@ button { font: inherit; }
 @media (max-width: 800px) {
   .about-layout { grid-template-columns: 1fr 1fr; gap: 24px; }
   .about-photo { min-height: 290px; }
-  .stats-grid { grid-template-columns: repeat(5,minmax(0,1fr)); }
+  .stats-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
   .stat { padding-inline: 4px; }
-  .stat strong { font-size: 26px; }
-  .stat small { font-size: 8px; }
+  .stat strong { font-size: 17px; }
+  .stat small { font-size: 9px; }
   .album-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .album-large { grid-row: span 2; min-height: 400px; }
+  .care-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .faq-layout { grid-template-columns: .85fr 1.15fr; gap: 28px; }
 }
 
@@ -508,6 +522,9 @@ button { font: inherit; }
   .stat { min-height: 125px; }
   .album-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .album-large { grid-row: auto; grid-column: 1 / -1; min-height: 240px; }
+  .care-grid { grid-template-columns: 1fr; }
+  .care-card { min-height: auto; padding: 21px; }
+  .care-icon { margin-bottom: 12px; }
   .partner-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
   .partner-mark { min-height: 95px; padding: 12px 8px; }
   .faq-layout { grid-template-columns: 1fr; gap: 28px; }
