@@ -164,6 +164,13 @@ button { font: inherit; }
 .program-copy-soft > p:not(.program-kicker), .program-copy-soft ul { color: #6f6568; }
 .program-copy-soft li::before { color: var(--red); }
 .program-copy-soft .button-primary:hover { background: var(--red-dark); }
+.program-extra-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 22px; }
+.program-extra-card { display: grid; grid-template-columns: minmax(130px,.78fr) 1fr; min-height: 225px; overflow: hidden; background: #fffafa; border: 1px solid #f1e4e5; box-shadow: 0 8px 24px rgba(67,20,29,.035); }
+.program-extra-card > img { width: 100%; height: 100%; min-height: 225px; object-fit: cover; }
+.program-extra-copy { align-self: center; padding: 25px 22px; }
+.program-extra-copy .program-kicker { color: var(--red); font-size: 8px; }
+.program-extra-copy h3 { margin: 0 0 10px; font-size: 18px; letter-spacing: -.025em; line-height: 1.25; }
+.program-extra-copy > p:last-child { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.75; }
 
 .stats-section { position: relative; overflow: hidden; color: #fff; background: linear-gradient(111deg,#9f1428,#bf2239 60%,#a9152c); }
 .stats-section::before, .stats-section::after { position: absolute; width: 420px; height: 420px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; content: ""; }
@@ -501,6 +508,8 @@ button { font: inherit; }
 .floating-socials .floating-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
 
 @media (max-width: 800px) {
+  .program-extra-grid { grid-template-columns: 1fr; }
+  .program-extra-card { grid-template-columns: minmax(160px,.75fr) 1fr; }
   .about-layout { grid-template-columns: 1fr 1fr; gap: 24px; }
   .about-photo { min-height: 290px; }
   .stats-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
@@ -514,6 +523,11 @@ button { font: inherit; }
 }
 
 @media (max-width: 620px) {
+  .program-extra-grid { gap: 12px; margin-top: 14px; }
+  .program-extra-card { grid-template-columns: 1fr; }
+  .program-extra-card > img { height: 190px; min-height: 190px; }
+  .program-extra-copy { padding: 19px; }
+  .program-extra-copy h3 { font-size: 17px; }
   .about-layout { grid-template-columns: 1fr; gap: 24px; }
   .about-photo { min-height: 240px; }
   .about-copy h2 { font-size: 34px; }
